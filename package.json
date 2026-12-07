@@ -1,0 +1,49 @@
+{
+  "name": "@mirinlabs/ai-readability-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and library to audit any URL for AI search crawler access (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot), /llms.txt, LocalBusiness JSON-LD, and no-JS HTML density.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "bin": {
+    "ai-readability-check": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "aeo",
+    "geo",
+    "ai-search",
+    "llms-txt",
+    "robots-txt",
+    "json-ld",
+    "seo-audit",
+    "cli"
+  ],
+  "homepage": "https://mirin.com/tools/ai-readability-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mirinlabs/ai-readability-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mirinlabs/ai-readability-check/issues"
+  },
+  "author": "Mirin Labs (https://mirin.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
